@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Check Your Eco-Friendly Score | Eco Website</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<!-- Add this before your nav -->
+<button class="nav-toggle" aria-label="Open navigation">
+  &#9776;
+</button>
+<nav class="main-nav">
+  <span class="nav-side nav-left">Waste less</span>
+  <div class="nav-center">
+    <a href="index.html">Home</a>
+    <a href="posters.html">Posters</a>
+    <a href="quiz.html">Check Your Eco-Friendly Score</a>
+    <a href="about.html">About Us</a>
+  </div>
+  <span class="nav-side nav-right">Save more</span>
+</nav>
+<div class="spacer"></div>
+<main>
+  <!-- White background card over page background -->
+  <section class="quiz-section-bg">
+    <div class="quiz-card quiz-flex">
+      <div class="quiz-text-col">
+        <h1>Check Your Eco-Friendly Score</h1>
+        <p class="quiz-desc">
+          Take our quiz to see how eco-friendly your lifestyle is!
+        </p>
+        <p class="quiz-desc">
+          🌱 Welcome to the Eco-Friendly Quiz! 🌱<br><br>
+          Are you curious about how your daily choices impact the environment? This short quiz is designed to help you discover your Eco-Friendly Score based on your habits and lifestyle. By answering just a few simple questions, you’ll get insights into how green your actions are and learn practical tips to become even more environmentally conscious. Whether you're a student, working professional, senior citizen, or child, this quiz is tailored for you.
+        </p>
+        <!-- Take Quiz Button -->
+        <div class="quiz-btn-area">
+          <div id="categoryArea" style="margin-top: 18px; display: flex; align-items: center; justify-content: space-between;">
+            <label for="categorySelect" style="color:#131a22; font-weight:600;">Select your category</label>
+            <select id="categorySelect" class="quiz-dropdown">
+              <option value="" disabled selected>Select</option>
+              <option value="child">Child</option>
+              <option value="student">Student</option>
+              <option value="professional">Working Professional</option>
+              <option value="senior">Senior Citizen</option>
+            </select>
+          </div>
+          <button id="startQuizBtn" class="quiz-action-btn" style="display:none; margin-top: 18px;">Start Quiz</button>
+        </div>
+      </div>
+      <div class="quiz-img-col">
+        <img src="assets/quiz_image1.jpeg" alt="Eco Quiz" class="quiz-side-img" />
+      </div>
+    </div>
+    <div id="quizContainer" style="display:none; margin-top:32px;"></div>
+  </section>
+</main>
+<script src="js/script.js"></script>
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-main-left">
+      We are a team of passionate people whose goal is to improve everyone's life through disruptive products. We build great products to solve your business problems. Our products are designed for small to medium size companies willing to optimize their performance.
+    </div>
+    <div class="footer-main-right">
+      <div class="footer-contact">
+        <div class="footer-contact-row2">
+          <img src="images/instagram log.jpg" alt="Social 1" class="footer-social-icon" />
+          <img src="images/twitter logo image.png" alt="Social 2" class="footer-social-icon" />
+          <img src="images/facebook logo image.png" alt="Social 3" class="footer-social-icon" />
+          <img src="images/mail logo.jpeg" alt="Social 4" class="footer-social-icon" />
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    Copyright © Company name
+  </div>
+</footer>
+</body>
+</html>
